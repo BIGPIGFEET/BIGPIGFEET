@@ -1,18 +1,9 @@
-## 👋 你好，我是YANG Song（Song Yang）
+## 👋 你好，我是 YANG Song（木子）
 
-- 🔭 我是同济大学计算机科学与技术专业的一名学生，你可以叫我木子
-- 🌱 正专注于智能体与AI的研究
-- 😄 仓库中保存了我的一些课程资料和项目代码
-
----
-
-#### 🚀 正在学习或使用以下语言或工具
-
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white) ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-
-### 📫 联系我
-
-邮箱：[![Email Badge](https://img.shields.io/badge/-QQEmail-000000?style=flat-square&logo=QQ&logoColor=white&link=mailto:1836863576@qq.com)](mailto:1836863576@qq.com) [![Email Badge](https://img.shields.io/badge/-TJEmail-00B2EE?style=flat-square&logoColor=white&link=mailto:2634111@tongji.edu.cn)](mailto:2634111@tongji.edu.cn)
+- 🎓 同济大学 · 计算机科学与技术
+- 🔭 关注 AI Agents 与大模型推理优化
+- 🌐 个人主页：[mzcshan.com](https://mzcshan.com)
+- 📫 联系我：[QQ 邮箱](mailto:1836863576@qq.com) · [同济邮箱](mailto:2634111@tongji.edu.cn)
 
 ---
 
